@@ -1,0 +1,26 @@
+# Gharonda Realty
+
+> RERA-registered real estate agency on MG Road, Gurugram, Haryana. Resale and new apartments, builder floors, rentals and commercial office space in Golf Course Road, Sohna Road, Dwarka Expressway and New Gurugram.
+
+Gharonda Realty is a RERA-registered real estate agency on MG Road, Gurugram, helping families buy, rent and invest in apartments, builder floors and commercial space across Gurugram.
+
+- Address: Office 309, Vipul Agora, MG Road, Gurugram, Haryana 122002, India
+- Phone: +91 98116 24053
+- Office hours: Mon–Sat 10:00–19:00, Sun 11:00–17:00
+- Services: Buy, rent, commercial leasing, new launches, home-loan help
+- Areas: Golf Course Road, Golf Course Extension Road, Sohna Road, Dwarka Expressway, New Gurugram
+- Brokerage: 1% on sale, one month's rent on lease
+- Founded: 2011
+
+## Pages
+
+- [Home](https://sunny-kanlas.github.io/test-website-real-estate/): Agency overview and FAQ
+- [About](https://sunny-kanlas.github.io/test-website-real-estate/about.html): Team and verification process
+- [Buy](https://sunny-kanlas.github.io/test-website-real-estate/buy.html): Homes for sale with prices
+- [Rent](https://sunny-kanlas.github.io/test-website-real-estate/rent.html): Homes for rent with prices
+- [Commercial](https://sunny-kanlas.github.io/test-website-real-estate/commercial.html): Commercial leasing and sales
+- [New projects](https://sunny-kanlas.github.io/test-website-real-estate/new-projects.html): New launches and what we check
+- [Listing: 3 BHK in Sector 65](https://sunny-kanlas.github.io/test-website-real-estate/property/3bhk-sector-65.html): Example property listing
+- [Localities](https://sunny-kanlas.github.io/test-website-real-estate/locality-guides.html): Locality comparisons
+- [Contact](https://sunny-kanlas.github.io/test-website-real-estate/contact.html): Office address and enquiry form
+- [Blog](https://sunny-kanlas.github.io/test-website-real-estate/blog.html): Property buying guides
